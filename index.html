@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>信评助手｜企业信用研究工作台</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-symbol">信</div><div><strong>信评助手</strong><span>Credit Research Copilot</span></div></div>
+      <nav>
+        <button class="nav-link active" data-page="projects"><span class="nav-icon">⌂</span><b>研究项目</b><em>2</em></button>
+        <button class="nav-link" data-page="inbox"><span class="nav-icon">↯</span><b>风险收件箱</b><em class="alert-count">4</em></button>
+        <button class="nav-link" data-page="profile"><span class="nav-icon">◎</span><b>主体信用画像</b></button>
+        <button class="nav-link" data-page="watch"><span class="nav-icon">◷</span><b>持续关注</b><i></i></button>
+        <button class="nav-link" data-page="reports"><span class="nav-icon">▤</span><b>信用报告与简评</b></button>
+      </nav>
+      <div class="side-insight"><span>本周研究进度</span><strong>78%</strong><div><i></i></div><p>2 个项目 · 1 项待复核</p></div>
+      <div class="analyst"><div>研</div><span><b>研究员工作区</b><small>Evidence-first</small></span><button>•••</button></div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div class="breadcrumb"><span>信评助手</span><i>/</i><b id="pageTitle">研究项目</b></div>
+        <div class="top-actions"><button class="global-search" id="searchOpen">⌕ <span>搜索主体、事件或报告</span><kbd>⌘ K</kbd></button><button class="round-button" data-detail="notifications">♢<i></i></button><div class="avatar">YZ</div></div>
+      </header>
+
+      <section class="page active" id="page-projects">
+        <div class="welcome-row"><div><span class="eyebrow">RESEARCH WORKSPACE</span><h1>下午好，继续你的信用研究</h1><p>将公开信息、财务变化与历史判断放在同一个研究脉络中。</p></div><button class="primary-button" data-detail="new-project">＋ 新建研究项目</button></div>
+        <div class="overview-strip"><div><span>进行中项目</span><strong>2</strong><small>一个项目待人工复核</small></div><div><span>本周新增风险</span><strong class="coral">4</strong><small>其中 2 项为高优先级</small></div><div><span>已核验证据</span><strong>48</strong><small>来自 6 类公开来源</small></div><div><span>报告与简评</span><strong>6</strong><small>本月新增 2 份</small></div></div>
+
+        <div class="section-heading"><div><h2>研究项目</h2><p>点击项目进入完整的主体研究视图</p></div><div class="view-switch"><button class="active">卡片</button><button>列表</button></div></div>
+        <div class="project-grid">
+          <article class="project-card shuanghui-card clickable" data-project="shuanghui">
+            <div class="project-cover"><div class="company-mark red">双</div><div class="project-status"><i></i>报告待复核</div><span class="project-number">CR · 000895</span></div>
+            <div class="project-body"><div class="project-title"><div><h3>双汇发展</h3><p>000895.SZ · 屠宰及肉制品</p></div><span class="risk-badge amber">较高风险</span></div><p class="project-thesis">盈利保持韧性，但短债增长、现金覆盖不足与投资现金流缺口使财务弹性收窄。</p><div class="project-progress"><span><b>研究进度</b><em>92%</em></span><div><i style="width:92%"></i></div></div><div class="project-meta"><span>22 个财务报告期</span><span>18 份公开文档</span><b>进入项目 →</b></div></div>
+          </article>
+          <article class="project-card vanke-card clickable" data-project="vanke">
+            <div class="project-cover"><div class="company-mark blue">万</div><div class="project-status warm"><i></i>事件待核验</div><span class="project-number">CR · 000002</span></div>
+            <div class="project-body"><div class="project-title"><div><h3>万科企业</h3><p>000002.SZ · 房地产开发</p></div><span class="risk-badge coral-bg">重点关注</span></div><p class="project-thesis">股东借款缓释近期兑付压力，但内生现金流偏弱，对外部支持的依赖仍未改变。</p><div class="project-progress"><span><b>研究进度</b><em>68%</em></span><div><i class="blue-progress" style="width:68%"></i></div></div><div class="project-meta"><span>4 项新增事件</span><span>3 项待核实</span><b>进入项目 →</b></div></div>
+          </article>
+          <button class="add-project-card" data-detail="new-project"><span>＋</span><b>添加研究主体</b><p>输入证券代码或公司名称，创建新的研究项目</p></button>
+        </div>
+
+        <div class="home-grid">
+          <article class="white-card activity-card"><div class="card-head"><div><h2>最近研究活动</h2><p>项目的重要变化与人工操作</p></div><button data-page-jump="inbox">查看全部 →</button></div><div class="activity-list"><div><i class="green-dot">✓</i><span><b>双汇发展方法论校验完成</b><small>业务风险、财务风险与来源完整性 8/8 通过</small></span><time>12 分钟前</time></div><div><i class="orange-dot">!</i><span><b>万科新增股东借款事件待核验</b><small>可能影响流动性与外部支持判断</small></span><time>1 小时前</time></div><div><i class="blue-dot">↗</i><span><b>双汇发展 2026Q1 财务数据更新</b><small>净利润同比 +13.42%，现金短债覆盖 0.42x</small></span><time>昨天</time></div></div></article>
+          <article class="white-card quick-card"><div class="card-head"><div><h2>快捷入口</h2><p>继续最重要的研究任务</p></div></div><button data-page-jump="inbox"><span class="soft-icon coral-soft">↯</span><div><b>处理风险事项</b><small>4 项等待判断</small></div><em>→</em></button><button data-page-jump="profile"><span class="soft-icon blue-soft">◎</span><div><b>查看信用画像</b><small>对比核心信用维度</small></div><em>→</em></button><button data-page-jump="reports"><span class="soft-icon green-soft">▤</span><div><b>打开最新报告</b><small>双汇发展 · 待复核</small></div><em>→</em></button></article>
+        </div>
+      </section>
+
+      <section class="page" id="page-inbox">
+        <div class="page-heading"><div><span class="eyebrow">RISK INBOX</span><h1>风险收件箱</h1><p>不是资讯列表，而是可能改变既有信用判断的新信息。</p></div><div class="heading-stat"><span>待处理</span><strong>4</strong><small>2 项高优先级</small></div></div>
+        <div class="filter-row"><div class="filter-tabs"><button class="active" data-risk-filter="all">全部 <b>4</b></button><button data-risk-filter="high">高优先级 <b>2</b></button><button data-risk-filter="medium">中优先级 <b>1</b></button><button data-risk-filter="done">已核验 <b>1</b></button></div><button class="outline-button">筛选与排序 ⌄</button></div>
+        <div class="risk-feed">
+          <article class="risk-card clickable" data-priority="high" data-detail="vanke-loan"><div class="priority-bar high"></div><div class="company-mark blue small">万</div><div class="risk-copy"><div class="risk-meta"><span class="priority-pill high">高优先级</span><span>临时公告</span><time>2025-02-10</time></div><h2>获深铁集团 28 亿元股东借款，用于偿还公开市场债务</h2><p>近期兑付压力得到缓释，但需要结合现金缺口、抵质押安排和支持持续性判断是否改变原有观点。</p><div class="tag-row"><span>外部支持</span><span>流动性</span><span>融资依赖</span></div></div><div class="risk-conclusion"><span>AI 初判</span><strong class="green-text">短期缓释</strong><small>长期趋势未变</small><button>开始核验 →</button></div></article>
+          <article class="risk-card clickable" data-priority="high" data-detail="shuanghui-liquidity"><div class="priority-bar high"></div><div class="company-mark red small">双</div><div class="risk-copy"><div class="risk-meta"><span class="priority-pill high">高优先级</span><span>财务季报</span><time>2026-04-28</time></div><h2>短期有息债务升至 135.41 亿元，现金覆盖率降至 0.42x</h2><p>盈利改善未同步转化为流动性余量，投资支出与短债增长共同压缩财务弹性。</p><div class="tag-row"><span>短期偿债</span><span>现金覆盖</span><span>财务弹性</span></div></div><div class="risk-conclusion"><span>AI 初判</span><strong class="coral-text">风险增强</strong><small>建议进入重点关注</small><button>查看依据 →</button></div></article>
+          <article class="risk-card clickable" data-priority="medium" data-detail="shuanghui-dividend"><div class="priority-bar medium"></div><div class="company-mark red small">双</div><div class="risk-copy"><div class="risk-meta"><span class="priority-pill medium">中优先级</span><span>年度报告</span><time>2026-03-25</time></div><h2>拟每 10 股派发现金红利 8 元，关注分红对财务弹性的影响</h2><p>股东回报具有积极意义，但在现金短债覆盖不足时，高比例分红可能增加外部融资需求。</p><div class="tag-row"><span>现金分红</span><span>财务政策</span><span>自由现金流</span></div></div><div class="risk-conclusion"><span>AI 初判</span><strong class="amber-text">需要复核</strong><small>核对全年现金流</small><button>进入分析 →</button></div></article>
+          <article class="risk-card verified clickable" data-priority="done" data-detail="shuanghui-audit"><div class="priority-bar done"></div><div class="company-mark red small">双</div><div class="risk-copy"><div class="risk-meta"><span class="priority-pill done">已核验</span><span>审计报告</span><time>2026-03-25</time></div><h2>2025 年财务报表获得标准审计意见</h2><p>审计机构认为财务报表在所有重大方面公允反映公司财务状况、经营成果与现金流量。</p><div class="tag-row"><span>报表质量</span><span>审计意见</span></div></div><div class="risk-conclusion"><span>研究员结论</span><strong class="green-text">正面支持</strong><small>证据已定位至第 3 页</small><button>查看记录 →</button></div></article>
+        </div>
+      </section>
+
+      <section class="page" id="page-profile">
+        <div class="page-heading"><div><span class="eyebrow">ISSUER CREDIT PROFILE</span><h1>主体信用画像</h1><p>用统一维度理解不同企业的核心信用矛盾。</p></div><div class="issuer-tabs"><button class="active" data-issuer="shuanghui"><span class="company-mark red tiny">双</span>双汇发展</button><button data-issuer="vanke"><span class="company-mark blue tiny">万</span>万科企业</button></div></div>
+        <section class="profile-hero white-card"><div class="profile-company"><div class="company-mark red large" id="profileMark">双</div><div><span id="profileCode">000895.SZ · 屠宰及肉制品</span><h2 id="profileName">双汇发展</h2><p id="profileSummary">盈利韧性较强，流动性和现金流质量是当前主要约束。</p></div></div><div class="profile-score"><span>综合信用得分</span><strong id="totalScore">67</strong><small>/ 100</small><em id="scoreLabel">中等偏弱</em></div><div class="profile-trend"><span>信用趋势</span><strong id="profileTrend">稳定 →</strong><small>更新于 2026-04-28</small></div></section>
+        <div class="profile-grid">
+          <article class="white-card radar-card"><div class="card-head"><div><h2>信用能力雷达</h2><p>得分越高代表该维度信用表现越强</p></div><button data-detail="scoring">评分说明 ⓘ</button></div><div class="radar-wrap"><svg viewBox="0 0 320 300" aria-label="信用能力雷达图"><g class="radar-grid"><polygon points="160,28 275,93 275,207 160,272 45,207 45,93"></polygon><polygon points="160,61 246,110 246,190 160,239 74,190 74,110"></polygon><polygon points="160,94 217,127 217,173 160,206 103,173 103,127"></polygon><line x1="160" y1="28" x2="160" y2="272"></line><line x1="45" y1="93" x2="275" y2="207"></line><line x1="275" y1="93" x2="45" y2="207"></line></g><polygon id="radarShape" class="radar-shape" points="160,55 236,106 211,170 160,223 90,186 75,108"></polygon><g class="radar-points" id="radarPoints"><circle cx="160" cy="55" r="4"></circle><circle cx="236" cy="106" r="4"></circle><circle cx="211" cy="170" r="4"></circle><circle cx="160" cy="223" r="4"></circle><circle cx="90" cy="186" r="4"></circle><circle cx="75" cy="108" r="4"></circle></g><g class="radar-labels"><text x="160" y="17">盈利能力</text><text x="282" y="88">杠杆水平</text><text x="290" y="222">现金流</text><text x="160" y="294">流动性</text><text x="28" y="222">经营稳定</text><text x="24" y="88">外部支持</text></g></svg><div class="radar-score-list" id="scoreList"></div></div></article>
+          <article class="white-card factor-card"><div class="card-head"><div><h2>信用因素拆解</h2><p>分数、事实与风险含义相互对应</p></div></div><div class="factor-list" id="factorList"></div></article>
+        </div>
+        <div class="metric-row" id="profileMetrics"></div>
+      </section>
+
+      <section class="page" id="page-watch">
+        <div class="page-heading"><div><span class="eyebrow">CONTINUOUS MONITORING</span><h1>持续关注的动态清单</h1><p>将一次性信用结论转化为有优先级、有状态的后续跟踪任务。</p></div><button class="primary-button" data-detail="new-watch">＋ 添加关注项</button></div>
+        <div class="watch-summary"><div><span class="color-dot red-dot"></span><p>高优先级</p><strong>3</strong><small>需要近期核验</small></div><div><span class="color-dot orange-dot"></span><p>中优先级</p><strong>4</strong><small>持续跟踪变化</small></div><div><span class="color-dot green-dot"></span><p>正常监测</p><strong>5</strong><small>尚未触发阈值</small></div><div class="next-review"><span>下次集中复核</span><strong>08.25</strong><small>还有 8 天</small></div></div>
+        <div class="watch-toolbar"><div class="issuer-filter"><button class="active">全部主体</button><button>双汇发展</button><button>万科企业</button></div><button class="outline-button">优先级排序 ↓</button></div>
+        <div class="watch-board">
+          <div class="watch-column high-column"><div class="column-head"><span><i></i>高优先级</span><b>3</b></div><article class="watch-card clickable" data-detail="watch-debt"><div class="watch-card-top"><span>万科企业</span><em>流动性</em></div><h3>未来 12 个月逐月债务到期分布</h3><p>核实公开债务、银行借款和非标融资的到期节奏。</p><div class="watch-foot"><span>截止 08.20</span><b>证据不足</b></div></article><article class="watch-card clickable" data-detail="watch-cash"><div class="watch-card-top"><span>双汇发展</span><em>偿债能力</em></div><h3>非受限现金与短期债务覆盖</h3><p>区分受限资金，验证真实可动用流动性。</p><div class="watch-foot"><span>季度更新</span><b>0.42x</b></div></article><article class="watch-card clickable" data-detail="watch-food"><div class="watch-card-top"><span>双汇发展</span><em>事件风险</em></div><h3>食品安全与品牌声誉事件</h3><p>跟踪监管处罚、召回和重大质量事件。</p><div class="watch-foot"><span>每日监测</span><b>信息缺口</b></div></article></div>
+          <div class="watch-column medium-column"><div class="column-head"><span><i></i>中优先级</span><b>4</b></div><article class="watch-card clickable" data-detail="watch-support"><div class="watch-card-top"><span>万科企业</span><em>外部支持</em></div><h3>深铁后续支持额度与持续性</h3><p>支持形式是否由事件性安排转为长期机制。</p><div class="watch-foot"><span>事件触发</span><b>持续关注</b></div></article><article class="watch-card clickable" data-detail="watch-margin"><div class="watch-card-top"><span>双汇发展</span><em>盈利能力</em></div><h3>猪价变化与吨利、毛利率联动</h3><p>观察成本下降能否稳定转化为盈利改善。</p><div class="watch-foot"><span>月度更新</span><b>趋势稳定</b></div></article><article class="watch-card clickable" data-detail="watch-dividend"><div class="watch-card-top"><span>双汇发展</span><em>财务政策</em></div><h3>资本开支与现金分红安排</h3><p>判断内部现金能否覆盖投资和股东回报。</p><div class="watch-foot"><span>半年更新</span><b>需要复核</b></div></article></div>
+          <div class="watch-column normal-column"><div class="column-head"><span><i></i>正常监测</span><b>5</b></div><article class="watch-card clickable" data-detail="watch-audit"><div class="watch-card-top"><span>双汇发展</span><em>报表质量</em></div><h3>审计意见与关键审计事项</h3><p>2025 年获得标准审计意见，存货减值为关键事项。</p><div class="watch-foot"><span>年度更新</span><b>正常</b></div></article><article class="watch-card clickable" data-detail="watch-industry"><div class="watch-card-top"><span>双汇发展</span><em>行业风险</em></div><h3>生猪出栏量与行业供给</h3><p>2025 年生猪出栏量同比增长 2.4%。</p><div class="watch-foot"><span>季度更新</span><b>正常</b></div></article><button class="mini-add" data-detail="new-watch">＋ 添加监测项</button></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-reports">
+        <div class="page-heading"><div><span class="eyebrow">REPORTS & CREDIT NOTES</span><h1>信用报告与简评</h1><p>按研究任务选择完整主体报告或短篇事件简评。</p></div><button class="primary-button" data-detail="generate-report">＋ 生成新报告</button></div>
+        <div class="report-highlight clickable" data-detail="full-report"><div class="report-art"><span>INTERNAL CREDIT RESEARCH</span><b>双汇发展</b><strong>信用评级资质<br>分析报告</strong><i></i><small>2026 · Q1</small></div><div class="highlight-copy"><div class="report-label">最新完整报告 <span>待人工复核</span></div><h2>双汇发展信用评级资质分析报告</h2><p>涵盖行业、经营、财务、外部支持、方法论应用、改善与恶化触发因素，并附官方 PDF 页码证据。</p><div class="report-info"><div><span>风险层级</span><b>较高风险</b></div><div><span>信用趋势</span><b class="green-text">稳定</b></div><div><span>证据</span><b>48 项</b></div><div><span>质量校验</span><b>8/8</b></div></div><div class="report-actions"><a href="deliverables/final/双汇发展_信用评级资质分析报告_面试展示版.pdf" target="_blank">打开展示版 PDF ↗</a><button>查看报告详情 →</button></div></div></div>
+        <div class="section-heading"><div><h2>信用简评</h2><p>面向新增事件和定期跟踪的短篇研究结论</p></div><button class="outline-button">全部类型 ⌄</button></div>
+        <div class="note-grid"><article class="note-card clickable" data-detail="note-vanke"><div class="note-head"><span class="company-mark blue tiny">万</span><div><b>重大事件简评</b><small>2025-02-10 · 412 字</small></div><em class="coral-bg">待确认</em></div><h3>股东借款缓释近期兑付压力，但未改变流动性承压趋势</h3><p>深铁集团提供 28 亿元借款具有短期正面影响，但公司内生现金流和融资依赖问题仍需持续关注。</p><div class="note-foot"><span>4 项证据</span><span>外部支持 · 流动性</span><b>阅读全文 →</b></div></article><article class="note-card clickable" data-detail="note-shuanghui"><div class="note-head"><span class="company-mark red tiny">双</span><div><b>季度跟踪简评</b><small>2026-04-28 · 536 字</small></div><em class="amber">已生成</em></div><h3>盈利改善但现金覆盖仍弱，财务弹性较历史水平收窄</h3><p>净利润和经营现金流同比改善，但短期有息债务增长使现金短债覆盖率降至 0.42x。</p><div class="note-foot"><span>7 项证据</span><span>财务风险 · 现金流</span><b>阅读全文 →</b></div></article><article class="note-card clickable" data-detail="note-audit"><div class="note-head"><span class="company-mark red tiny">双</span><div><b>审计事项简评</b><small>2026-03-25 · 286 字</small></div><em class="green-bg">已复核</em></div><h3>标准审计意见提供正面支持，存货减值仍需动态跟踪</h3><p>审计报告未显示重大保留事项，存货跌价准备被列为关键审计事项。</p><div class="note-foot"><span>3 项证据</span><span>报表质量</span><b>阅读全文 →</b></div></article></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"><span>✓</span><p>操作成功</p></div>
+  <div class="modal" id="searchModal"><div class="search-panel"><div class="search-input">⌕<input placeholder="搜索主体、风险事件或研究报告"><kbd>ESC</kbd></div><p>快速访问</p><button data-project="shuanghui"><span class="company-mark red tiny">双</span><div><b>双汇发展</b><small>主体研究 · 报告待复核</small></div><em>→</em></button><button data-project="vanke"><span class="company-mark blue tiny">万</span><div><b>万科企业</b><small>事件核验 · 2 项高优先级</small></div><em>→</em></button></div></div>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="detail-drawer" id="detailDrawer"><button class="drawer-close" id="drawerClose">×</button><div id="drawerContent"></div></aside>
+  <script src="app.js?v=20260817-2"></script>
+</body>
+</html>
